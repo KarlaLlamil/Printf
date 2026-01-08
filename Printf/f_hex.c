@@ -6,13 +6,13 @@
 /*   By: karlarod <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/04 18:50:28 by karlarod          #+#    #+#             */
-/*   Updated: 2025/02/16 21:57:27 by karlarod         ###   ########.fr       */
+/*   Updated: 2025/03/14 16:00:19 by karlarod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-void	ft_toupper(char *str)
+static void	ft_toupper(char *str)
 {
 	while (*str)
 	{
@@ -30,7 +30,6 @@ static void	f_rgth(int buff, int len, unsigned long nmb, t_fmt_spcfy *format)
 	unsigned long	n;
 
 	count = buff;
-	n = nmb;
 	while (count > buff - len)
 	{
 		--count;
@@ -112,7 +111,7 @@ void	f_hex(unsigned long nmb, char c, t_fmt_spcfy *format, int *counter)
 		format->flags[2] = 'A';
 	if (c == 'p' && nmb == 0)
 	{
-		*counter += write(1, "(nil)", 5);
+		ft_ptstr((char *)(&"(nil)"), format, counter);
 		return ;
 	}
 	if ((format->prcn > len && c != 'p')

@@ -6,7 +6,7 @@
 /*   By: karlarod <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 19:46:13 by karlarod          #+#    #+#             */
-/*   Updated: 2025/02/16 22:18:01 by karlarod         ###   ########.fr       */
+/*   Updated: 2025/03/05 21:58:42 by karlarod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ void	ft_utoa(unsigned int n, t_fmt_spcfy *format, int *counter);
 int		ft_printf(const char *str, ...);
 int		ft_int_len(long n);
 int		ft_int_len(long n);
-void	ft_toupper(char *str);
 int		ft_hex_len(unsigned long n);
+void	f_flag(char **str, va_list *args, t_fmt_spcfy *format, int *count);
 
 #endif

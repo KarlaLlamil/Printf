@@ -6,7 +6,7 @@
 /*   By: karlarod <karlarod@student.42madrid.c      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/01/24 08:40:20 by karlarod          #+#    #+#             */
-/*   Updated: 2025/02/16 21:53:03 by karlarod         ###   ########.fr       */
+/*   Updated: 2025/03/14 15:18:19 by karlarod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,7 +83,7 @@ void	ft_utoa(unsigned int n, t_fmt_spcfy *format, int *counter)
 		n = n / 10;
 	}
 	if (format->prcn > len
-		|| (n == 0 && format->flags[3] == '.' && format->prcn <= 0))
+		|| (numb == 0 && format->flags[3] == '.' && format->prcn <= 0))
 		len = format->prcn;
 	if (format->width > len)
 		buff = format->width;
